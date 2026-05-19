@@ -8,8 +8,7 @@ Today I learned about:
 
 ---
 
-### Day 2 (Planned)
-Next, I plan to dive into:
+### Day 2 
 * **Lists:** Ordered (`<ol>`) and unordered (`<ul>`) lists.
 * **Links & Images:** Adding hyperlinks (`<a>`) and embedding images (`<img>`).
 * **Attributes:** Understanding `href`, `src`, and `alt`.
